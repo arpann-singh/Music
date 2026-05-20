@@ -1,0 +1,6 @@
+{
+  "name": "RetroGroove",
+  "description": "RetroGroove is a gorgeous retro-themed music player featuring live rotating cassette tapes, glowing responsive VU meters, local media support, and an AI Retro DJ powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Solid Deep Retro Navy background -->
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M0,0h108v108h-108z" />
+
+    <!-- Isometric Retro Grid line patterns in neon violet/purple -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M18,0 L18,108 M36,0 L36,108 M54,0 L54,108 M72,0 L72,108 M90,0 L90,108"
+        android:strokeWidth="1.2"
+        android:strokeColor="#1F2E2E4E" />
+
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M0,18 L108,18 M0,36 L108,36 M0,54 L108,54 M0,72 L108,72 M0,90 L108,90"
+        android:strokeWidth="1.2"
+        android:strokeColor="#1F2E2E4E" />
+
+    <!-- Glowing magenta horizon/sun outline style -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M24,85 C24,55 84,55 84,85"
+        android:strokeWidth="2"
+        android:strokeColor="#22FF2D78" />
+</vector>
